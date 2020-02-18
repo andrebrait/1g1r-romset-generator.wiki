@@ -1,6 +1,6 @@
 [Getting started](start)
 
-[Previewing the resulting set](Previewing_the_resulting_set)
+[Previewing the resulting set](preview)
 
 [Generating the 1G1R set](generating)
 
