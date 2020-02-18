@@ -1,5 +1,3 @@
-# [Introduction](intro)
-
 [Getting started](start)
 
 [Previewing the resulting set](preview)
