@@ -11,7 +11,7 @@
     - To make your life easier, unzip the DATs to the same folder as you unzipped the tool.
 9. Open a _command-line prompt_ or _Power Shell_ on the folder you unzipped the tool. On UNIXes, any terminal emulator will probably do.
     - On Windows, you can hold `Shift` and `Right-click` an empty space in the folder you extracted the tool to and an option to open the command-line prompt or PowerShell in that folder will appear.
-10. If this is your first time doing this, reading the next section is highly recommended. If you know what you're doing, go to the _**Generating the 1G1R set**_ section.
+10. If this is your first time doing this, reading the next section is highly recommended. If you know what you're doing, go to the [Generating the 1G1R set](Generating-the-1G1R-set) section.
 
 ___
 ## Previewing the resulting set
