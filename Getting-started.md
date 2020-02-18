@@ -1,15 +1,3 @@
-# Intro
-
-This project came about due to the combined shortcomings of the current ways one could generate a 1G1R ROM set, which you can read about [here](https://github.com/andrebrait/1g1r-romset-generator/blob/master/README.md#motivation). It's quite simply named _**1G1R ROM set generator**_ as that's quite simply what it does: it generated custom 1G1R ROM sets.
-
-The TL;DR version is:
-
-1. There are issues with how ROM management tools generate 1G1R sets
-2. Batch scripts are nice but _inflexible_
-
-___
-# The Guide
-
 1. Download and install [Python 3](https://www.python.org/). If you're on Linux, chances are you already have it.
     - Note for **Windows** users: check the box that says _**Add Python 3.X to PATH**_ to make things easier for you in the steps ahead.
     - For some systems, such as **Windows**, you might need to replace the `python3` part of the commands with just `python`.
