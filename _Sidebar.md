@@ -1,4 +1,4 @@
-# [Introduction](Home)
+# [Introduction](intro)
 
 [Getting started](start)
 
