@@ -25,6 +25,6 @@ It should now look into your folder and check the candidate ROMs you have. If yo
 
 - Note that this will also take into account _Prototype_, _Beta_, _Sample_, _Demo_, _Program_ and _BIOS_ ROMs. In order to exclude those, use the options `--no-proto`, `--no-beta`, etc., or `--no-all` to filter all of them out in one go.
     - `--no-all` does _**not**_ exclude _Unlicensed_ ROMs.
-- In order to also exclude _Unlicensed_ ROMs, use the `--no-unlicensed` option.  
+- In order to exclude _Unlicensed_ ROMs, use the `--no-unlicensed` option.  
 
 After you are satisfied with your preview, we can finally generate our set!
