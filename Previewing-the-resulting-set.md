@@ -23,7 +23,7 @@ python3 generate.py -r USA,EUR -e zip -d "Nintendo - Nintendo Entertainment Syst
 
 It should now look into your folder and check the candidate ROMs you have. If you don't have the best ones, it'll warn you about it and it'll look for the next best possible choice. If you have no candidates at all, it will also warn you.
 
-- Note that this will also take into account _Prototype_, _Beta_, _Sample_, _Demo_, _Program_ and _BIOS_ ROMs. In order to exclude those, use the options `--no-proto`, `--no-beta`, etc., or `--no-all` to filter all of them out in one go.
+- Note that this will also take into account _Prototype_, _Beta_, _Sample_, _Demo_, _Program_ and _BIOS_ ROMs. In order to exclude those, use the options `--no-proto`, `--no-beta`, etc., or `--no-all` to filter them all out in one go.
     - `--no-all` does _**not**_ exclude _Unlicensed_ ROMs.
 - In order to exclude _Unlicensed_ ROMs, use the `--no-unlicensed` option.  
 
