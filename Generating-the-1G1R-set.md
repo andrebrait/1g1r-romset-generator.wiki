@@ -13,3 +13,5 @@ python3 generate.py -r USA,EUR -l en -e zip --exclude "Virtual Console,GameCube"
 ```
 
 - Note: by default, the tool will _copy_ the files to the destination folder. If you'd like the tool to _move_ them, use the `--move` option.
+- **Important note**: starting from version 1.6.0, it supports finding the right files by checking their hashes. This takes longer (because it has to read the files) but is _**highly recommended**_ given changes in the DAT files make relying on file names a very bad idea. To use it, add the option `--use-hashes` to your command.
+- **Important note 2**: there was a bug when checking hashes for some consoles (NES, FDS, etc.) which has been fully fixed in version 1.8.0. Checking hashes will be made the default in the future.
