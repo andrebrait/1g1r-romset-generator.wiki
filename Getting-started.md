@@ -4,7 +4,7 @@
 2. Don't be afraid of the command-line! It's a lot easier than it looks, even on Windows!
 3. Grab the latest release of my tool [here](https://github.com/andrebrait/1g1r-romset-generator/releases/latest).
 4. Unzip it somewhere. It doesn't really matter where, but make sure to keep both `.py` files in the same folder!
-5. Go to [this page](https://datomatic.no-intro.org/?page=download&fun=xml) on DAT-o-MATIC.
+5. Go to [this page](https://datomatic.no-intro.org/?page=download&op=xml) on DAT-o-MATIC.
     - _Special attention on this step. You need to download a **Parent/Clone XML** DAT, and **NOT** a **Standard DAT**_. 
 6. In the upper left corner you should see a drop-down menu with a video game system's name. Click on that and change it to the system you want.
 7. Check the "Default parent if there is no p/c info" (always do this as **some games will be missed if it isn't done**).
